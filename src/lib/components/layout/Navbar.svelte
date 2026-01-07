@@ -1,11 +1,11 @@
 <script>
-	import logo from '$lib/assets/logo.svg';
+	import logo from '$lib/assets/logo.webp';
 </script>
 
 <nav class="flex bg-gray-800 px-4 py-2 text-white">
 	<!-- Logo -->
 	<div class="mr-16 flex items-center">
-		<img class="w-24" src={logo} alt="FF" width="96" height="52" />
+		<enhanced:img src={logo} alt="FF" width="96" height="52" />
 	</div>
 
 	<!-- Navigation links -->
